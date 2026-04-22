@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nome": "Jacob Elordi",
+    "cargo": "Gerente",
+    "salario": 5200.00,
+    "dataContatacao": "2024-04-10",
+    "avatar": "https://contactanycelebrity.com/cac/wp-content/uploads/contact-jacob-elordi-2.jpg"
+  },
+  {
+    "id": 2,
+    "nome": "Sydney",
+    "cargo": "Garçonete",
+    "salario": 1800.00,
+    "dataContatacao": "2023-11-05",
+    "avatar": "https://pbs.twimg.com/media/G0_gSJkWIAAiUEQ.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Brandon",
+    "cargo": "Cozinheiro",
+    "salario": 2500.00,
+    "dataContatacao": "2022-08-20",
+    "avatar": "https://www.correiobraziliense.com.br/cbradar/wp-content/uploads/2025/04/Brandon-Sklenar_1744707818840.jpg"
+  },
+  {
+    "id": 4,
+    "nome": "Millie Bobby Brown",
+    "cargo": "Auxiliar de Cozinha",
+    "salario": 1600.00,
+    "dataContatacao": "2024-01-15",
+    "avatar": "https://i.pinimg.com/736x/3f/9b/15/3f9b15e432410fa1c03c41909ead83de.jpg"
+  },
+  {
+    "id": 5,
+    "nome": "Hudson",
+    "cargo": "Garçom",
+    "salario": 1800.00,
+    "dataContatacao": "2023-06-30",
+    "avatar": "https://i.pinimg.com/1200x/17/8c/57/178c57df4e9f7509dec2dea2b8d7d77c.jpg"
+  },
+  {
+    "id": 6,
+    "nome": "Sabrina Carpenter",
+    "cargo": "Caixa",
+    "salario": 2000.00,
+    "dataContatacao": "2022-12-01",
+    "avatar": "https://i.pinimg.com/736x/1a/d4/cc/1ad4cc8e6edd67be97e0aa3d2b369193.jpg"
+  },
+  {
+    "id": 7,
+    "nome": "Michele Monroe",
+    "cargo": "Chef",
+    "salario": 6000.00,
+    "dataContatacao": "2021-09-10",
+    "avatar": "https://i.pinimg.com/1200x/7c/fb/74/7cfb74917671a4958521ab704d43324f.jpg"
+  },
+  {
+    "id": 8,
+    "nome": "Madelyn cline",
+    "cargo": "Recepcionista",
+    "salario": 1900.00,
+    "dataContatacao": "2023-03-22",
+    "avatar": "https://i.pinimg.com/736x/f2/e2/2b/f2e22bb3ffa60b505d9fb03eda911431.jpg"
+  },
+  {
+    "id": 9,
+    "nome": "Taylor Lautner",
+    "cargo": "Entregador",
+    "salario": 1700.00,
+    "dataContatacao": "2024-02-18",
+    "avatar": "https://i.pinimg.com/736x/9a/d5/ed/9ad5ed49a91091bf798cb7f63a9cbdd5.jpg"
+  },
+  {
+    "id": 10,
+    "nome": "Manon",
+    "cargo": "Auxiliar de Limpeza",
+    "salario": 1500.00,
+    "dataContatacao": "2023-10-12",
+    "avatar": "https://i.pinimg.com/736x/13/97/d6/1397d69e9b4b3b0572ad11697119096d.jpg"
+  }
+]
